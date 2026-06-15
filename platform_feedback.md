@@ -1,3 +1,17 @@
-- Consider not using float/double for money. Ideally use some sort of Money class, or have a tested pathway that converts Float/Double to Int/BigInt. This would be at the server boundary, I think.
-- Protocol-oriented API is more 'normal', but consider going struct + extensions ie; Max Humber: https://maxhumber.com/clientpattern. Seems simpler to me.
-- Using judicious amounts of haptics can be a very nice addition.
+# Platform Feedback
+
+The Food Mart implementation surfaced several patterns that could be standardized across mobile
+features. The recommendations below focus on reducing repeated decisions, making asynchronous
+behaviour easier to test, and improving the reliability of service integrations.
+
+Observed Need | Proposed Standard | Expected Delivery Benefit |
+|---|---|---|
+| Features need small, testable boundaries around network and side-effecting operations. `CatalogClient` and `PurchaseClient` use value types containing async closures, which made live, preview, and test behaviour easy to substitute without a mocking framework. | Adopt value-type capability clients with narrowly scoped operations and standard `.live`, `.preview`, and test implementations. This could be documented as an alternative to protocol-oriented service APIs, following patterns such as Max Humber's [Client Pattern](https://maxhumber.com/clientpattern). | Reduces dependency-injection and mocking boilerplate, keeps feature dependencies explicit, and makes deterministic tests quicker to write. |
+| The cost of altering or changing views must be kept as low as possible, and SwiftUI Previews should be leveraged as much as possible. The above standard can facilitate this, allowing us to provide `.preview` data for each View we create. | Ensure that all Clients provide .preview implementations, and use these to construct various SwiftUI Previews. This allows us to look at potential success and error states at the same time. | Faster UI iteration, especially for UI states that aren't as common on the happy path.
+| Loading and purchasing flows must prevent duplicate work, handle cancellation, and represent progress, success, empty, and failure states consistently. These decisions currently live within each feature model. | Establish a documented async feature-state pattern, with examples for duplicate-request prevention, cancellation checks before committing results, retry behaviour, and preservation of user data after failure. Prefer guidance and small reusable helpers over a highly generic state machine. | Prevents common concurrency and state-management defects while giving users consistent loading, failure, and retry experiences. |
+| Monetary values must remain precise across API decoding, domain logic, display, and purchase submission. The app uses `Decimal`, while the proposed purchase response uses integer minor units. | Define a platform-wide money representation. Use integer minor units and an explicit currency at service boundaries, with a tested `Money` domain type or conversion pathway for client-side formatting and calculations. Avoid `Float` and `Double` for money. | Prevents rounding defects, makes currency assumptions explicit, and gives teams one reviewed approach for monetary calculations and formatting. |
+| Small confirmations such as adding an item, changing a filter, or completing a purchase can benefit from tactile feedback when visual feedback alone is easy to miss. | Document approved uses of SwiftUI sensory feedback and provide guidance on restraint, accessibility, and avoiding feedback for routine navigation. | Adds useful confirmation to important interactions without creating inconsistent or excessive haptics across the app. |
+
+These recommendations are candidates for follow-up platform work rather than requirements for this
+time-boxed implementation. The value-type client pattern, async feature-state guidance, money
+representation, and mutation-contract guidance would provide the highest immediate return.
