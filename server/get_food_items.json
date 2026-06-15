@@ -1,0 +1,212 @@
+[
+  {
+    "uuid": "a1f7b3e5-4c1d-42e9-8f2a-8cbb8b1f6f01",
+    "name": "Bananas",
+    "price": 1.49,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/bananas.png"
+  },
+  {
+    "uuid": "e9f2c6d5-4b3e-41a7-8c4d-5e9f7a2b4a09",
+    "name": "Apple",
+    "price": 0.99,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/apple.png"
+  },
+  {
+    "uuid": "a3b6e8f9-8f7a-41d2-8e9a-9a3b6e8f9a23",
+    "name": "Grapes",
+    "price": 4.99,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/grapes.png"
+  },
+  {
+    "uuid": "b6c8f3e2-8a1b-47e3-9d2f-2b6e4d8a1a06",
+    "name": "Spinach",
+    "price": 2.99,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/spinach.png"
+  },
+  {
+    "uuid": "a9b2e3f4-4a3d-47f8-8d5c-5a9b2e3f4a29",
+    "name": "Tomatoes",
+    "price": 2.49,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/tomatoes.png"
+  },
+  {
+    "uuid": "f5b7e2d1-3c4a-4e5f-8c2d-1b4e6d7a9a05",
+    "name": "Chicken breast",
+    "price": 11.99,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/chicken_breast.png"
+  },
+  {
+    "uuid": "c2e4d6b7-8e1a-43f0-8b7e-9f1c2e3d6a02",
+    "name": "Pork cutlet",
+    "price": 7.99,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/pork_cutlet.png"
+  },
+  {
+    "uuid": "f0a3d7e6-5c4b-4e8f-9d5a-6f0e8b3c5a10",
+    "name": "Ground beef",
+    "price": 9.99,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/ground_beef.png"
+  },
+  {
+    "uuid": "b0c3f4e5-5b4e-48e9-8b6c-6b0c3f4e5a30",
+    "name": "Chicken thighs",
+    "price": 9.49,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/chicken_thighs.png"
+  },
+  {
+    "uuid": "b4c7f0e1-9a8b-42f3-9b0a-0b4c7f0e1a24",
+    "name": "Steak",
+    "price": 16.49,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/steak.png"
+  },
+  {
+    "uuid": "a7b0e2f3-2b1c-46f5-8c3d-3a7b0e2f3a17",
+    "name": "Bacon",
+    "price": 7.49,
+    "category_uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/bacon.png"
+  },
+  {
+    "uuid": "d3f5e2b8-1a2c-4b5e-9d2c-0f3b4e2d7a03",
+    "name": "Whole milk",
+    "price": 4.29,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/whole_milk.png"
+  },
+  {
+    "uuid": "e4a6f1c9-7b3d-41e2-91f1-2c4b1e7d8a04",
+    "name": "Cheddar cheese",
+    "price": 5.49,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/cheddar_cheese.png"
+  },
+  {
+    "uuid": "a1b4e8f7-6d5a-48e9-8b6c-7a1d9e3f6a11",
+    "name": "Butter",
+    "price": 4.99,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/butter.png"
+  },
+  {
+    "uuid": "b8c1f3e4-3c2d-47e6-9d4b-4b8c1f3e4a18",
+    "name": "Yogurt",
+    "price": 2.79,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/yogurt.png"
+  },
+  {
+    "uuid": "c5d8a1f2-0c9b-43e4-8a1b-1c5d8a1f2a25",
+    "name": "Almond milk",
+    "price": 4.49,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/almond_milk.png"
+  },
+  {
+    "uuid": "d4e7b9c0-9c8d-43e2-9f0a-0d4e2f8b9a14",
+    "name": "Eggs",
+    "price": 3.59,
+    "category_uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/eggs.png"
+  },
+  {
+    "uuid": "c7d9a4f3-2b1c-48e4-8a2d-3c7e5d9a2a07",
+    "name": "White bread",
+    "price": 3.49,
+    "category_uuid": "e0d8a1f6-7b2c-4e2c-91f1-9b8f7e3d5a10",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/white_bread.png"
+  },
+  {
+    "uuid": "b2c5f9e8-7a6b-41c0-9d7a-8b2f0d4e7a12",
+    "name": "Baguette",
+    "price": 3.99,
+    "category_uuid": "e0d8a1f6-7b2c-4e2c-91f1-9b8f7e3d5a10",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/baguette.png"
+  },
+  {
+    "uuid": "c9d2a4f5-4d3e-48a7-8e5c-5c9d2a4f5a19",
+    "name": "Multigrain bread",
+    "price": 4.29,
+    "category_uuid": "e0d8a1f6-7b2c-4e2c-91f1-9b8f7e3d5a10",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/multigrain_bread.png"
+  },
+  {
+    "uuid": "d6e9b2c3-1d0a-44f5-9b2c-2d6e9b2c3a26",
+    "name": "Bagels",
+    "price": 3.79,
+    "category_uuid": "e0d8a1f6-7b2c-4e2c-91f1-9b8f7e3d5a10",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/bagels.png"
+  },
+  {
+    "uuid": "d8e1b5c4-3a2d-4f6e-9b3c-4d8e6f1b3a08",
+    "name": "Frozen peas",
+    "price": 2.79,
+    "category_uuid": "a9c4f1e0-3b2d-4d6a-8c5e-0b4f1b6d9a23",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/frozen_peas.png"
+  },
+  {
+    "uuid": "c3d6a8f9-8b7c-42d1-8e9f-9c3d1e5f8a13",
+    "name": "Ice cream",
+    "price": 6.49,
+    "category_uuid": "a9c4f1e0-3b2d-4d6a-8c5e-0b4f1b6d9a23",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/ice_cream.png"
+  },
+  {
+    "uuid": "d0e3b5c6-5e4f-49a8-9f6d-6d0e3b5c6a20",
+    "name": "Frozen berries",
+    "price": 5.99,
+    "category_uuid": "a9c4f1e0-3b2d-4d6a-8c5e-0b4f1b6d9a23",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/frozen_berries.png"
+  },
+  {
+    "uuid": "e7f0c1d4-2e1b-45f6-8c3d-3e7f0c1d4a27",
+    "name": "Frozen pizza",
+    "price": 7.99,
+    "category_uuid": "a9c4f1e0-3b2d-4d6a-8c5e-0b4f1b6d9a23",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/frozen_pizza.png"
+  },
+  {
+    "uuid": "e5f8c0d1-0d9e-44f3-8a1b-1e5f9a0c1a15",
+    "name": "Canned beans",
+    "price": 1.89,
+    "category_uuid": "c2f3d7e1-8b1a-4c5e-9d2f-6f0b3e2d8a45",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/canned_beans.png"
+  },
+  {
+    "uuid": "e1f4c6d7-6f5e-4a9b-8d7a-7e1f4c6d7a21",
+    "name": "Rice",
+    "price": 3.19,
+    "category_uuid": "c2f3d7e1-8b1a-4c5e-9d2f-6f0b3e2d8a45",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/rice.png"
+  },
+  {
+    "uuid": "f2a5d7e8-7e6f-4b0c-9a8d-8f2a5d7e8a22",
+    "name": "Pasta",
+    "price": 2.49,
+    "category_uuid": "c2f3d7e1-8b1a-4c5e-9d2f-6f0b3e2d8a45",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/pasta.png"
+  },
+  {
+    "uuid": "f8a1d2e3-3f2c-46e7-9d4b-4f8a1d2e3a28",
+    "name": "Olive oil",
+    "price": 8.99,
+    "category_uuid": "c2f3d7e1-8b1a-4c5e-9d2f-6f0b3e2d8a45",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/olive_oil.png"
+  },
+  {
+    "uuid": "f6a9d1e2-1a0b-45e4-9b2c-2f6a0e1d2a16",
+    "name": "Romaine lettuce",
+    "price": 2.79,
+    "category_uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "image_url": "https://7shifts.github.io/mobile-takehome/images/romaine_lettuce.png"
+  }
+]

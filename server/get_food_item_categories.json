@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "b1f6d8a5-0e29-4d70-8d4f-1f8c1d7a5b12",
+    "name": "Produce"
+  },
+  {
+    "uuid": "f3a6c4e2-1d4c-4a3c-8d3d-6b8c15f0e2b9",
+    "name": "Meat"
+  },
+  {
+    "uuid": "d2b7e3f9-5c4b-4e50-9b7a-3b7e6f4c2d18",
+    "name": "Dairy"
+  },
+  {
+    "uuid": "e0d8a1f6-7b2c-4e2c-91f1-9b8f7e3d5a10",
+    "name": "Bakery"
+  },
+  {
+    "uuid": "a9c4f1e0-3b2d-4d6a-8c5e-0b4f1b6d9a23",
+    "name": "Frozen"
+  },
+  {
+    "uuid": "c2f3d7e1-8b1a-4c5e-9d2f-6f0b3e2d8a45",
+    "name": "Pantry"
+  }
+]
