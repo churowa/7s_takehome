@@ -209,7 +209,7 @@ All focused Slice 4 tests pass.
 
 ## 5. Harden and Document the First Release
 
-**Status:** Proposed
+**Status:** Deferred
 
 **Vertical slice:** Critical-flow verification and handoff
 
