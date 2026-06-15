@@ -24,7 +24,7 @@ tests.
 | 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Done |
 | 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Done |
 | 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Done |
-| 5 | [Harden and document the first release](#5-harden-and-document-the-first-release) | Critical-flow verification and handoff | Proposed |
+| 5 | [Harden and document the first release](#5-harden-and-document-the-first-release) | Critical-flow verification and handoff | Deferred |
 
 ## Shared Assumptions
 
