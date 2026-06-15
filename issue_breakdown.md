@@ -20,7 +20,7 @@ tests.
 
 | Order | Issue | Vertical Slice | Status |
 |---|---|---|---|
-| 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | Proposed |
+| 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | In Progress |
 | 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Proposed |
 | 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Proposed |
 | 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Proposed |
@@ -48,7 +48,7 @@ tests.
 
 ## 1. Browse the Food Catalog
 
-**Status:** Proposed
+**Status:** In Progress
 
 **Vertical slice:** API to catalog UI
 
