@@ -1,0 +1,1 @@
+- Consider not using float/double for money. Ideally use some sort of Money class, or have a tested pathway that converts Float/Double to Int/BigInt. This would be at the server boundary, I think.
