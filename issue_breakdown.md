@@ -42,9 +42,6 @@ tests.
   app uses a deterministic successful implementation so the complete purchase flow can be
   demonstrated, while the proposed production contract is documented in
   `purchase_api_contract.md`.
-- Accessibility labels, Dynamic Type-friendly layouts, loading feedback, empty states, and useful
-  error messages are part of a functional implementation. Full localization, tablet-specific
-  layouts, authentication, analytics, and production design-system styling are outside scope.
 
 ## 1. Browse the Food Catalog
 
@@ -222,6 +219,7 @@ the written feedback required for handoff. This issue intentionally avoids addin
 
 - [ ] One lightweight UI test covers the critical happy path: browse, add repeated items, view the
       cart, remove an item, and purchase.
+- [ ] Ensure Accessibility Labels exist, and that the app responds well to Dynamic Type changes.
 - [ ] All focused behavioural tests and the critical UI test pass on an iPhone simulator.
 - [ ] The app remains usable with large Dynamic Type and includes meaningful accessibility labels
       for icon-only or ambiguous controls.
