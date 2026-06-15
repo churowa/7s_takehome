@@ -1,0 +1,5 @@
+- # POST api/purchase
+- array of objects (object is item uuid and quantity)
+- 200 return value means purchase successful
+- successful purchase should include receipt data
+- failure returns reason (eg. missing quantity, insufficient funds)
