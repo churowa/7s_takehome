@@ -124,7 +124,9 @@ struct CartModelTests {
         let bread = presentedItem(id: itemID(2), name: "Bread", price: 3.99)
         let recorder = PurchaseRecorder()
         let sut = CartModel(
-            purchaseClient: PurchaseClient(purchase: recorder.purchase)
+            purchaseClient: PurchaseClient { items in
+                await recorder.purchase(items)
+            }
         )
         sut.add(apples)
         sut.add(apples)
@@ -148,7 +150,9 @@ struct CartModelTests {
         let item = presentedItem(id: itemID(1), name: "Apples", price: 2.49)
         let purchase = PendingPurchase()
         let sut = CartModel(
-            purchaseClient: PurchaseClient(purchase: purchase.callAsFunction)
+            purchaseClient: PurchaseClient { items in
+                await purchase.callAsFunction(items)
+            }
         )
         sut.add(item)
 
@@ -169,12 +173,39 @@ struct CartModelTests {
         await firstTask.value
     }
 
+    @Test("A pending purchase prevents submitted units from being removed")
+    func pendingPurchasePreventsRemoval() async {
+        let item = presentedItem(id: itemID(1), name: "Apples", price: 2.49)
+        let purchase = PendingPurchase()
+        let sut = CartModel(
+            purchaseClient: PurchaseClient { items in
+                await purchase.callAsFunction(items)
+            }
+        )
+        sut.add(item)
+
+        let task = Task {
+            await sut.purchase()
+        }
+        await purchase.waitUntilCalled()
+
+        sut.removeOne(of: item.id)
+
+        #expect(sut.rows.map(\.id) == [item.id])
+        #expect(sut.totalUnitCount == 1)
+
+        await purchase.resume()
+        await task.value
+    }
+
     @Test("A completed purchase does not clear units added after submission")
     func completedPurchasePreservesUnitsAddedAfterSubmission() async throws {
         let item = presentedItem(id: itemID(1), name: "Apples", price: 2.49)
         let purchase = PendingPurchase()
         let sut = CartModel(
-            purchaseClient: PurchaseClient(purchase: purchase.callAsFunction)
+            purchaseClient: PurchaseClient { items in
+                await purchase.callAsFunction(items)
+            }
         )
         sut.add(item)
 
@@ -221,7 +252,9 @@ struct CartModelTests {
             ]
         )
         let sut = CartModel(
-            purchaseClient: PurchaseClient(purchase: purchase.callAsFunction)
+            purchaseClient: PurchaseClient { items in
+                try await purchase.callAsFunction(items)
+            }
         )
         sut.add(item)
 
@@ -247,7 +280,7 @@ private actor PurchaseRecorder {
 }
 
 private actor PendingPurchase {
-    private var continuation: CheckedContinuation<Void, Never>?
+    private var continuations: [CheckedContinuation<Void, Never>] = []
     private var waiters: [CheckedContinuation<Void, Never>] = []
     private(set) var callCount = 0
 
@@ -260,7 +293,7 @@ private actor PendingPurchase {
         waiters.removeAll()
 
         await withCheckedContinuation { continuation in
-            self.continuation = continuation
+            continuations.append(continuation)
         }
     }
 
@@ -275,8 +308,10 @@ private actor PendingPurchase {
     }
 
     func resume() {
-        continuation?.resume()
-        continuation = nil
+        for continuation in continuations {
+            continuation.resume()
+        }
+        continuations.removeAll()
     }
 }
 

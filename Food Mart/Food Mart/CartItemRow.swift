@@ -7,6 +7,8 @@ import SwiftUI
 
 struct CartItemRow: View {
     let row: CartRow
+    let canRemove: Bool
+    let removeOne: () -> Void
 
     var body: some View {
         HStack(spacing: 16) {
@@ -38,6 +40,11 @@ struct CartItemRow: View {
                 Text("Quantity: \(row.quantity)")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+
+                Button("Remove One", systemImage: "minus.circle", action: removeOne)
+                    .buttonStyle(.borderless)
+                    .disabled(canRemove == false)
+                    .accessibilityLabel("Remove one \(row.name)")
             }
 
             Spacer(minLength: 0)

@@ -23,7 +23,7 @@ tests.
 | 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | Done |
 | 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Done |
 | 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Done |
-| 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Proposed |
+| 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Done |
 | 5 | [Harden and document the first release](#5-harden-and-document-the-first-release) | Critical-flow verification and handoff | Proposed |
 
 ## Shared Assumptions
@@ -164,7 +164,7 @@ All focused Slice 3 tests pass. Cart behavior and navigation were verified in th
 
 ## 4. Remove and Purchase Cart Items
 
-**Status:** Proposed
+**Status:** Done
 
 **Vertical slice:** Cart action to completed purchase
 
@@ -176,16 +176,16 @@ client-facing behaviour.
 
 ### Acceptance Criteria
 
-- [ ] The user can remove one unit of an item from the cart.
-- [ ] Removing the last unit removes that item's row.
-- [ ] The cart's total item count updates after every removal.
-- [ ] A purchase action is available when the cart contains items and unavailable when it is empty.
-- [ ] Starting a purchase shows progress and prevents duplicate purchase submissions.
-- [ ] A successful purchase empties the cart and gives the user clear confirmation.
-- [ ] A failed purchase preserves the cart and gives the user a retry path.
-- [ ] `purchase_api_contract.md` recommends request and response formats that support quantities,
+- [x] The user can remove one unit of an item from the cart.
+- [x] Removing the last unit removes that item's row.
+- [x] The cart's total item count updates after every removal.
+- [x] A purchase action is available when the cart contains items and unavailable when it is empty.
+- [x] Starting a purchase shows progress and prevents duplicate purchase submissions.
+- [x] A successful purchase empties the cart and gives the user clear confirmation.
+- [x] A failed purchase preserves the cart and gives the user a retry path.
+- [x] `purchase_api_contract.md` recommends request and response formats that support quantities,
       idempotency, success, and actionable failure responses.
-- [ ] Focused tests verify decrementing quantities, removing the final unit, successful purchase
+- [x] Focused tests verify decrementing quantities, removing the final unit, successful purchase
       clearing the cart, and failed purchase preserving the cart.
 
 ### Assumptions
@@ -200,6 +200,10 @@ client-facing behaviour.
 
 Review the failing removal and purchase tests before implementation. Once green, complete the full
 catalog-to-purchase flow in the simulator and separately verify the injected failure behaviour.
+
+Implementation is complete. Run the focused cart tests and verify the debug purchase flow in the
+simulator. Non-debug builds intentionally return an unavailable purchase failure until the
+production endpoint exists.
 
 ## 5. Harden and Document the First Release
 
