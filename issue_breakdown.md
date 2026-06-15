@@ -20,7 +20,7 @@ tests.
 
 | Order | Issue | Vertical Slice | Status |
 |---|---|---|---|
-| 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | In Progress |
+| 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | Done |
 | 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Proposed |
 | 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Proposed |
 | 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Proposed |
@@ -48,7 +48,7 @@ tests.
 
 ## 1. Browse the Food Catalog
 
-**Status:** In Progress
+**Status:** Done
 
 **Vertical slice:** API to catalog UI
 
@@ -61,14 +61,14 @@ subsequent slices.
 
 ### Acceptance Criteria
 
-- [ ] Launching the app shows a loading state while food items and categories are requested.
-- [ ] A successful response shows every food item in a scrollable list.
-- [ ] Each item row shows the item's name, dollar price, category name, and remotely loaded image.
-- [ ] Missing or failed images have a non-disruptive placeholder.
-- [ ] An empty catalog shows a clear empty state.
-- [ ] A failed catalog request shows a useful error state with a retry action.
-- [ ] The app runs on an iPhone simulator after the slice is complete.
-- [ ] Focused tests verify that successful, empty, and failed loads produce the expected catalog
+- [x] Launching the app shows a loading state while food items and categories are requested.
+- [x] A successful response shows every food item in a scrollable list.
+- [x] Each item row shows the item's name, dollar price, category name, and remotely loaded image.
+- [x] Missing or failed images have a non-disruptive placeholder.
+- [x] An empty catalog shows a clear empty state.
+- [x] A failed catalog request shows a useful error state with a retry action.
+- [x] The app runs on an iPhone simulator after the slice is complete.
+- [x] Focused tests verify that successful, empty, and failed loads produce the expected catalog
       presentation states.
 
 ### Assumptions
@@ -83,6 +83,8 @@ subsequent slices.
 
 Run the focused tests, launch the app, confirm remote images and all required item details appear,
 then simulate or inject empty and failed responses to verify the non-success states.
+
+Verified on an iPhone 17 Pro simulator. All 9 focused slice-one tests pass.
 
 ## 2. Sort and Filter the Catalog
 
