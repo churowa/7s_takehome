@@ -8,6 +8,10 @@ nonisolated struct Catalog: Sendable {
     let categories: [FoodCategory]
 
     var presentedItems: [PresentedFoodItem] {
+        presentedItems(for: items)
+    }
+
+    func presentedItems(for items: [FoodItem]) -> [PresentedFoodItem] {
         let categoryNames = Dictionary(
             uniqueKeysWithValues: categories.map { ($0.id, $0.name) }
         )

@@ -21,7 +21,7 @@ tests.
 | Order | Issue | Vertical Slice | Status |
 |---|---|---|---|
 | 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | Done |
-| 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Proposed |
+| 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Done |
 | 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Proposed |
 | 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Proposed |
 | 5 | [Harden and document the first release](#5-harden-and-document-the-first-release) | Critical-flow verification and handoff | Proposed |
@@ -88,7 +88,7 @@ Verified on an iPhone 17 Pro simulator. All 9 focused slice-one tests pass.
 
 ## 2. Sort and Filter the Catalog
 
-**Status:** Proposed
+**Status:** Done
 
 **Vertical slice:** User controls to visible results
 
@@ -99,16 +99,16 @@ both choices together to the already loaded catalog without another network requ
 
 ### Acceptance Criteria
 
-- [ ] The user can sort visible food items by ascending price.
-- [ ] The user can sort visible food items by descending price.
-- [ ] The user can select one or more categories.
-- [ ] Selecting categories shows items belonging to any selected category.
-- [ ] Clearing all category selections shows all food items.
-- [ ] Sorting remains applied when category selections change, and filtering remains applied when
+- [x] The user can sort visible food items by ascending price.
+- [x] The user can sort visible food items by descending price.
+- [x] The user can select one or more categories.
+- [x] Selecting categories shows items belonging to any selected category.
+- [x] Clearing all category selections shows all food items.
+- [x] Sorting remains applied when category selections change, and filtering remains applied when
       sort order changes.
-- [ ] When filters produce no matches, the UI explains that no items match and offers a clear path
+- [x] When filters produce no matches, the UI explains that no items match and offers a clear path
       back to all items.
-- [ ] Focused tests verify ascending order, descending order, multiple-category filtering, clearing
+- [x] Focused tests verify ascending order, descending order, multiple-category filtering, clearing
       filters, and combined sorting and filtering.
 
 ### Assumptions
@@ -122,6 +122,8 @@ both choices together to the already loaded catalog without another network requ
 
 Review the failing sorting and filtering tests before implementation. Once green, exercise each
 control in the simulator and confirm the displayed results always match the active controls.
+
+All focused Slice 2 tests pass.
 
 ## 3. Add Items and View the Cart
 

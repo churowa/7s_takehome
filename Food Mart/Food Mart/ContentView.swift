@@ -17,7 +17,7 @@ struct ContentView: View {
                 case .idle, .loading:
                     loadingView
                 case .loaded(let items):
-                    catalogList(items)
+                    CatalogView(model: model, items: items)
                 case .empty:
                     ContentUnavailableView(
                         "No Food Available",
@@ -40,6 +40,13 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("Food Mart")
+            .toolbar {
+                if case .loaded = model.state {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        PriceSortMenu(model: model)
+                    }
+                }
+            }
         }
         .task {
             guard case .idle = model.state else {
@@ -56,13 +63,6 @@ struct ContentView: View {
                 .foregroundStyle(.secondary)
         }
         .accessibilityElement(children: .combine)
-    }
-
-    private func catalogList(_ items: [PresentedFoodItem]) -> some View {
-        List(items) { item in
-            CatalogItemRow(item: item)
-        }
-        .listStyle(.plain)
     }
 }
 
