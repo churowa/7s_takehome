@@ -13,5 +13,5 @@ Observed Need | Proposed Standard | Expected Delivery Benefit |
 | Small confirmations such as adding an item, changing a filter, or completing a purchase can benefit from tactile feedback when visual feedback alone is easy to miss. | Document approved uses of SwiftUI sensory feedback and provide guidance on restraint, accessibility, and avoiding feedback for routine navigation. | Adds useful confirmation to important interactions without creating inconsistent or excessive haptics across the app. |
 
 These recommendations are candidates for follow-up platform work rather than requirements for this
-time-boxed implementation. The value-type client pattern, async feature-state guidance, money
-representation, and mutation-contract guidance would provide the highest immediate return.
+time-boxed implementation. The value-type client pattern, async feature-state guidance, and money
+representation, would provide the highest immediate return.
