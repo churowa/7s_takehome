@@ -8,16 +8,21 @@
 import SwiftUI
 
 struct ContentView: View {
-    let model: CatalogModel
+    let catalogModel: CatalogModel
+    let cartModel: CartModel
 
     var body: some View {
         NavigationStack {
             Group {
-                switch model.state {
+                switch catalogModel.state {
                 case .idle, .loading:
                     loadingView
                 case .loaded(let items):
-                    CatalogView(model: model, items: items)
+                    CatalogView(
+                        catalogModel: catalogModel,
+                        cartModel: cartModel,
+                        items: items
+                    )
                 case .empty:
                     ContentUnavailableView(
                         "No Food Available",
@@ -32,7 +37,7 @@ struct ContentView: View {
                     } actions: {
                         Button("Retry") {
                             Task {
-                                await model.load()
+                                await catalogModel.load()
                             }
                         }
                         .buttonStyle(.borderedProminent)
@@ -41,18 +46,28 @@ struct ContentView: View {
             }
             .navigationTitle("Food Mart")
             .toolbar {
-                if case .loaded = model.state {
+                if case .loaded = catalogModel.state {
                     ToolbarItem(placement: .topBarTrailing) {
-                        PriceSortMenu(model: model)
+                        PriceSortMenu(model: catalogModel)
                     }
+                }
+
+                ToolbarItem(placement: .topBarTrailing) {
+                    CartToolbarLink(totalUnitCount: cartModel.totalUnitCount)
+                }
+            }
+            .navigationDestination(for: AppDestination.self) { destination in
+                switch destination {
+                case .cart:
+                    CartView(model: cartModel)
                 }
             }
         }
         .task {
-            guard case .idle = model.state else {
+            guard case .idle = catalogModel.state else {
                 return
             }
-            await model.load()
+            await catalogModel.load()
         }
     }
 
@@ -67,5 +82,8 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView(model: CatalogModel(client: .preview))
+    ContentView(
+        catalogModel: CatalogModel(client: .preview),
+        cartModel: CartModel()
+    )
 }

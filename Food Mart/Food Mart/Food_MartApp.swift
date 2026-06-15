@@ -10,10 +10,11 @@ import SwiftUI
 @main
 struct Food_MartApp: App {
     @State private var catalogModel = CatalogModel()
+    @State private var cartModel = CartModel()
 
     var body: some Scene {
         WindowGroup {
-            ContentView(model: catalogModel)
+            ContentView(catalogModel: catalogModel, cartModel: cartModel)
         }
     }
 }

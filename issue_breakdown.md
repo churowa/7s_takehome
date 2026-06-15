@@ -22,7 +22,7 @@ tests.
 |---|---|---|---|
 | 1 | [Browse the food catalog](#1-browse-the-food-catalog) | API to catalog UI | Done |
 | 2 | [Sort and filter the catalog](#2-sort-and-filter-the-catalog) | User controls to visible results | Done |
-| 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Proposed |
+| 3 | [Add items and view the cart](#3-add-items-and-view-the-cart) | Catalog action to cart UI | Done |
 | 4 | [Remove and purchase cart items](#4-remove-and-purchase-cart-items) | Cart action to completed purchase | Proposed |
 | 5 | [Harden and document the first release](#5-harden-and-document-the-first-release) | Critical-flow verification and handoff | Proposed |
 
@@ -127,7 +127,7 @@ All focused Slice 2 tests pass.
 
 ## 3. Add Items and View the Cart
 
-**Status:** Proposed
+**Status:** Done
 
 **Vertical slice:** Catalog action to cart UI
 
@@ -138,14 +138,14 @@ repeat additions and the total cart item count immediately visible.
 
 ### Acceptance Criteria
 
-- [ ] Every catalog item has an action that adds one unit to the cart.
-- [ ] The same catalog item can be added more than once.
-- [ ] The catalog page shows the total number of units in the cart.
-- [ ] The user can navigate between the catalog and cart pages without losing cart contents.
-- [ ] The cart page lists every distinct selected item with its name, unit price, image, and
+- [x] Every catalog item has an action that adds one unit to the cart.
+- [x] The same catalog item can be added more than once.
+- [x] The catalog page shows the total number of units in the cart.
+- [x] The user can navigate between the catalog and cart pages without losing cart contents.
+- [x] The cart page lists every distinct selected item with its name, unit price, image, and
       quantity.
-- [ ] The cart page shows an empty state before any items are added.
-- [ ] Focused tests verify adding one item, adding the same item repeatedly, adding different items,
+- [x] The cart page shows an empty state before any items are added.
+- [x] Focused tests verify adding one item, adding the same item repeatedly, adding different items,
       and calculating the total unit count.
 
 ### Assumptions
@@ -159,6 +159,8 @@ repeat additions and the total cart item count immediately visible.
 
 Review the failing cart-state tests before implementation. Once green, add repeated and distinct
 items in the simulator, verify the count, and navigate back and forth between both pages.
+
+All focused Slice 3 tests pass. Cart behavior and navigation were verified in the simulator.
 
 ## 4. Remove and Purchase Cart Items
 

@@ -7,6 +7,7 @@ import SwiftUI
 
 struct CatalogItemRow: View {
     let item: PresentedFoodItem
+    let addToCart: () -> Void
 
     var body: some View {
         HStack(spacing: 16) {
@@ -38,6 +39,9 @@ struct CatalogItemRow: View {
 
                 Text(item.price, format: .currency(code: "USD"))
                     .font(.subheadline.weight(.semibold))
+
+                Button("Add to Cart", systemImage: "cart.badge.plus", action: addToCart)
+                    .buttonStyle(.bordered)
             }
 
             Spacer(minLength: 0)
